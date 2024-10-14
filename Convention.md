@@ -9,6 +9,8 @@
 - main branch : 실제 출시 버전으로 배포를 진행
 - feature branch : 개발 단위별 브랜치를 생성하여 main으로 merge
 
+- 신규 기능 개발 시 feature/ branch 생성하여 작업 후, PR 생성하여 리뷰 후 main branch에 merge하는 방식으로 진행
+
  
 ### Commit Message
 ```
