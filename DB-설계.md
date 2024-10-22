@@ -1,4 +1,13 @@
 [ERD](https://dbdiagram.io/d/knorda-6717c68b97a66db9a3e24b9d)
+### Convention
+- 예약어의 사용은 최대한 피한다
+- table name은 소문자 단수형을 사용. 여러 단어로 된 이름을 사용한다면 `_`를 사용해 구분한다.
+	- 최대한 적은 단어를 사용한다
+- Primary Key의 name은 `테이블명_id`를 사용한다
+- Foreign Key의 name은 `부모테이블명_id`를 사용한다
+- column name은 소문자로, 띄어쓰기는 `_`로 대체한다
+- 하나의 테이블이 너무 많은 column을 가지지 않도록 한다.
+	- 보통 10개 이내가 적절하고, 15개 이상으로 넘어간다면 정보의 책임에 따라 테이블을 나눈다
 ### 생각할 사안
 - auctions 테이블에서 제일 최신의 경매 현황을 가져올 때 (아마 첫번째 방법이 제일 좋을 듯함 DB의 INSERT/UPDATE가 최소이므로)
 	1. auctions.auction_id를 사용해서 auctionLogs 테이블의 최신의 데이터를 가져오기
