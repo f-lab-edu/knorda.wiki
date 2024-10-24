@@ -10,7 +10,9 @@
 	- 보통 10개 이내가 적절하고, 15개 이상으로 넘어간다면 정보의 책임에 따라 테이블을 나눈다
 - 시간을 의미하는 컬럼은 `~_at`을 사용한다
 	- 의미에 따라 과거형 (`created_at`), 현재형 동사(`start_at`)을 사용한다
-- boolean 컬럼은 `is_~ed`를 사용한다
+- boolean 컬럼은 `is_~ed`를 사용한다 (`is_deleted`, `is_automated`)
+	- success만 예외로 그대로 사용한다 (`is_succeeded`가 맞는데 success라는 단어를 자주 쓰니까)
+- 기본적으로 soft-delete를 사용하며, 삭제 여부를 저장하는 `is_deleted` boolean 컬럼을 추가한다
 
 ### 생각할 사안
 - auctions 테이블에서 제일 최신의 경매 현황을 가져올 때 (아마 첫번째 방법이 제일 좋을 듯함 DB의 INSERT/UPDATE가 최소이므로)
