@@ -17,6 +17,11 @@
 - 기타 integer 컬럼의 컨벤션
 	- 가격을 의미하는 컬럼은 `price_~`를 사용한다 (`price_product`, `price_bid`...)
 
+### 용어별 의미
+- auction : 경매
+- bid : 입찰
+- bid_max : 최고 입찰가
+
 ### 생각할 사안
 - auctions 테이블에서 제일 최신의 경매 현황을 가져올 때 (아마 첫번째 방법이 제일 좋을 듯함 DB의 INSERT/UPDATE가 최소이므로)
 	1. auctions.auction_id를 사용해서 auctionLogs 테이블의 최신의 데이터를 가져오기
