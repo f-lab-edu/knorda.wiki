@@ -19,20 +19,20 @@
 ### 상품 관리
 `/product` directory 하위에 구성
 
-| method | path                    | description                   |
-|--------|-------------------------|-------------------------------|
-| POST   | /product/register       | 상품 등록                         |
-| GET    | /product/list           | 상품 목록 조회                      |
-| GET    | /product/{product-id}   | 상품 상세 조회                      |
-| PUT    | /product/{product-id}   | 상품 정보 수정                      |
-| DELETE | /product/{product-id}   | 상품 삭제                         |
+| method | path                  | description                   |
+|--------|-----------------------|-------------------------------|
+| POST   | /product              | 상품 등록                         |
+| GET    | /product/list         | 상품 목록 조회                      |
+| GET    | /product/{product-id} | 상품 상세 조회                      |
+| PUT    | /product/{product-id} | 상품 정보 수정                      |
+| DELETE | /product/{product-id} | 상품 삭제                         |
 
 ### 경매
 `/auction` directory 하위에 구성
 
 | method | path                  | description |
 |--------|-----------------------|-------------|
-| POST   | /auction/register     | 경매 등록       |
+| POST   | /auction              | 경매 등록       |
 | GET    | /auction/list         | 경매 목록 조회    |
 | GET    | /auction/{auction-id} | 경매 기본 정보 조회 |
 | PUT    | /auction/{auction-id} | 경매 정보 수정    |
