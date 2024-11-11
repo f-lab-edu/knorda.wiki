@@ -23,6 +23,9 @@
   - GET은 브라우저에서 캐싱된 페이지를 보여주는 경우가 있으므로, POST를 사용하여 캐싱을 방지함
   - DELETE를 사용하는 경우도 있는 것으로 보이는데, 객체를 삭제하지 않으므로 POST를 사용하는 것이 더 맞는듯
 
+- GET `/users`의 경우 RESTful하려면 users list를 조회해야 함
+  - 자기 자신의 정보를 조회하는 URI는 `/user`? or `/users/{user-id}`를 사용?
+
 ### 상품 관리
 상품 객체는 `/products`
 
