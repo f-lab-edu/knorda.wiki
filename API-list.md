@@ -2,20 +2,20 @@
 - `/v1`
 
 ### 사용자 기능
-- 사용자 객체는 `/users`
+- 사용자 객체는 `/members`
 
 | method | path                         | description          |
 |--------|------------------------------|----------------------|
 | POST   | /login                       | ID/password를 입력해 로그인 |
 | POST   | /logout                      | 로그아웃                 |
-| POST   | /users                        | 회원가입                 |
-| GET    | /users/duplicate-id/{user-id} | id 중복 여부 찾기          |
-| GET    | /users                        | 자신의 정보 조회            |
-| PUT    | /users                        | 자신의 정보 수정            |
-| DELETE | /users                        | 자신의 정보 삭제            |
-| GET    | /users/{user-id}              | 사용자 정보 조회            |
-| PUT    | /users/{user-id}              | 사용자 정보 수정            |
-| DELETE | /users/{user-id}              | 사용자 정보 삭제            |
+| POST   | /members                        | 회원가입                 |
+| GET    | /members/duplicate-id/{member-id} | id 중복 여부 찾기          |
+| GET    | /members                        | 자신의 정보 조회            |
+| PUT    | /members                        | 자신의 정보 수정            |
+| DELETE | /members                        | 자신의 정보 삭제            |
+| GET    | /members/{member-id}              | 사용자 정보 조회            |
+| PUT    | /members/{member-id}              | 사용자 정보 수정            |
+| DELETE | /members/{member-id}              | 사용자 정보 삭제            |
 
 - `/users/{user-id}/~` path는 관리자 접근 용으로 
 
