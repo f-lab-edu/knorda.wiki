@@ -10,14 +10,15 @@
 | POST   | /logout                      | 로그아웃                 |
 | POST   | /members                        | 회원가입                 |
 | GET    | /members/duplicate-id/{member-name} | id 중복 여부 찾기          |
-| GET    | /members                        | 자신의 정보 조회            |
+| GET    | /members/me                     | 자신의 정보 조회            |
 | PUT    | /members                        | 자신의 정보 수정            |
 | DELETE | /members                        | 자신의 정보 삭제            |
 | GET    | /members/{member-id}              | 사용자 정보 조회            |
+| GET    | /members                        | 전체 회원 정보 조회          |
 | PUT    | /members/{member-id}              | 사용자 정보 수정            |
 | DELETE | /members/{member-id}              | 사용자 정보 삭제            |
 
-- `/users/{user-id}/~` path는 관리자 접근 용으로 
+- `/members/{user-id}/~` path는 관리자 접근 용으로 
 
 - `id`는 컬럼의 Primary key이고, 로그인 시에 사용하는 `사용자 아이디`는 member-name
 
