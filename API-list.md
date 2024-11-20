@@ -39,6 +39,20 @@
 | GET    | /products/{product-id} | 상품 상세 조회    |
 | PUT    | /products/{product-id} | 상품 정보 수정    |
 | DELETE | /products/{product-id} | 상품 삭제       |
+| POST   | /products/{product-id}/images | 상품 이미지 등록    |
+| PUT    | /products/{product-id}/images | 상품 이미지 수정    |
+| DELETE | /products/{product-id}/images | 상품 이미지 삭제    |
+| GET    | /products/{product-id}/images | 상품 이미지 조회 (URL 리턴?)    |
+
+- 상품 등록/수정 시 이미지는 어떻게?
+  - 이미지를 등록/삭제하는 method를 추가 (multipart/form-data를 통해서 image 파일 직접 업로드)
+  - form-data로 직접 이미지를 올리는 것 이외에도, url을 받아서 처리할 수도 있도록?
+- 이미지를 업로드하는 위치는?
+  - 우선 WAS가 실행되는 서버에 업로드하는 것으로 구현하고, 이후에 클라우드 스토리지를 사용하는 것으로 변경하면 좋을 듯
+- 이미지 데이터를 저장하는 entity를 추가해야 하나?
+  - 상품 엔티티가 있는 경우에만 이미지를 등록/삭제 가능하게 해도 문제없을 것 같음
+  - 상품 당 두 개 이상의 이미지를 가지게 할 경우에는 별개의 엔티티를 추가하는 것이 맞다
+
 
 ### 경매
 `/auctions` 
