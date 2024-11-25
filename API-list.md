@@ -35,7 +35,7 @@
 | method | path                   | description |
 |--------|------------------------|-------------|
 | POST   | /products              | 상품 등록       |
-| GET    | /products              | 상품 목록 조회    |
+| GET    | /products              | 상품 목록 조회 (querying 가능하게)    |
 | GET    | /products/{product-id} | 상품 상세 조회    |
 | PUT    | /products/{product-id} | 상품 정보 수정    |
 | DELETE | /products/{product-id} | 상품 삭제       |
