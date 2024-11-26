@@ -58,6 +58,15 @@
   - 상품명과 설명은 비어있지 않아야 함
   - 상품명은 삭제되지 않은 상품과 중복되면 안 됨
 
+- 상품 검색
+| variable | description |
+|----------|-------------|
+| productName | 상품명 |
+| userName | 사용자 ID |
+| startDateTime | 등록일 기준 시작 |
+| endDateTime | 등록일 기준 종료 |
+- startDateTime <= createdAt <= endDateTime
+   - 두 값 중 하나만 입력하면 안됨 (둘다입력해야함)
 
 ### 경매
 `/auctions` 
